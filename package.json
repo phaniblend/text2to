@@ -1,0 +1,38 @@
+{
+  "name": "2toReal-generator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "scripts": {
+  "start": "npx tsx run.ts",
+  "studio": "npx tsx server.ts"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.250",
+    "@remotion/cli": "^4.0.250",
+    "@remotion/renderer": "^4.0.250",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "get-audio-duration": "^4.0.1",
+    "katex": "^0.16.11",
+    "multer": "^2.2.0",
+    "ollama": "^0.5.14",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.250"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/katex": "^0.16.7",
+    "@types/multer": "^2.2.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4"
+  }
+}

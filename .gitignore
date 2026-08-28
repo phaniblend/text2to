@@ -1,0 +1,9 @@
+node_modules/
+output/
+public/*.mp3
+public/*.wav
+public/custom_*
+.remotion/
+.DS_Store
+dist/
+*.log
